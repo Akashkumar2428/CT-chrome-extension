@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "FocusTrack - Time Tracker & Productivity Analytics",
+  "version": "1.0.0",
+  "description": "Tracks active time on websites and syncs analytics to a backend.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "idle",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FocusTrack"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

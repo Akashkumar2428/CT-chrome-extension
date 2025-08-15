@@ -1,0 +1,1 @@
+chrome.runtime.sendMessage({type:'getQuickStats'}, (resp) => { document.getElementById('domain').textContent = resp?.currentDomain || '-'; document.getElementById('pending').textContent = `${resp?.pendingSec || 0}s`; });
